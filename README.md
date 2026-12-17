@@ -6,7 +6,7 @@ Kleine PWA für Klangschalen-Meditation: Schale wählen, Timer stellen, Gong am 
 - `index.html` – Oberfläche, Timer und Audio
 - `manifest.json` – macht die Seite als App installierbar
 - `sw.js` – Service Worker für Offline-Betrieb (bei Änderungen `V` hochzählen)
-- `*.mp3` – echte Klangschalen-Aufnahmen (Quelle: pixabay.com)
+- `*.mp3` – echte Klangschalen-Aufnahmen: `tibetisch.mp3` und `klassisch.mp3` von pixabay.com, `ombu.mp3` selbst aufgenommen
 
 ## Neue Schale hinzufügen
 1. mp3 in den Ordner legen
